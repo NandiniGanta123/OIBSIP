@@ -4,69 +4,219 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Creative Studio | Landing Page</title>
+    <meta name="description" content="NOVA Studio creates modern digital experiences, websites and creative solutions.">
+    <title>NOVA Studio | Creative Digital Agency</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <header>
-        <nav class="navbar">
-            <h2 class="logo">Creative Studio</h2>
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">NOVA<span>.</span></a>
+
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#work">Our Work</a></li>
             </ul>
+
+            <a href="#contact" class="nav-button">Let's Talk ↗</a>
         </nav>
     </header>
 
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <p class="tagline">WELCOME TO CREATIVE STUDIO</p>
-            <h1>Build Your Ideas Into Reality</h1>
-            <p>We create beautiful digital experiences that help your ideas grow.</p>
-            <a href="#services" class="btn">Explore Our Services</a>
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-glow"></div>
+
+            <div class="container hero-content">
+                <div class="hero-label">
+                    <span class="status-dot"></span>
+                    CREATIVE DIGITAL STUDIO
+                </div>
+
+                <h1>
+                    We turn bold ideas<br>
+                    into <span class="gradient-text">digital reality.</span>
+                </h1>
+
+                <p class="hero-description">
+                    We design and build beautiful digital experiences
+                    that help brands stand out, connect and grow.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#services" class="primary-button">
+                        Explore Our Services <span>↗</span>
+                    </a>
+                    <a href="#about" class="secondary-button">
+                        Discover NOVA
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>Creative</h3>
+                        <p>Thinking</p>
+                    </div>
+                    <div>
+                        <h3>Modern</h3>
+                        <p>Design</p>
+                    </div>
+                    <div>
+                        <h3>Digital</h3>
+                        <p>Experiences</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-orb orb-one"></div>
+            <div class="hero-orb orb-two"></div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about section-padding" id="about">
+            <div class="container about-grid">
+
+                <div class="section-heading">
+                    <span class="eyebrow">01 / ABOUT US</span>
+                    <h2>Creativity meets <span>technology.</span></h2>
+                </div>
+
+                <div class="about-content">
+                    <p>
+                        At NOVA Studio, we believe great digital experiences
+                        begin with great ideas. We combine creative thinking,
+                        thoughtful design and technology to create meaningful
+                        online experiences.
+                    </p>
+                    <a href="#contact" class="text-link">
+                        Let's create something great ↗
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section class="services section-padding" id="services">
+            <div class="container">
+
+                <div class="section-top">
+                    <div>
+                        <span class="eyebrow">02 / WHAT WE DO</span>
+                        <h2>Our expertise<span>.</span></h2>
+                    </div>
+                    <p>
+                        Smart solutions and creative services
+                        designed to move your ideas forward.
+                    </p>
+                </div>
+
+                <div class="service-grid">
+
+                    <article class="service-card">
+                        <div class="card-icon">✳</div>
+                        <span class="card-number">01</span>
+                        <h3>Web Design</h3>
+                        <p>
+                            Beautiful, intuitive and user-friendly
+                            website designs that make an impression.
+                        </p>
+                        <a href="#contact" aria-label="Ask about web design">↗</a>
+                    </article>
+
+                    <article class="service-card featured">
+                        <div class="card-icon">⌘</div>
+                        <span class="card-number">02</span>
+                        <h3>Development</h3>
+                        <p>
+                            Responsive and modern websites built
+                            with clean and reliable code.
+                        </p>
+                        <a href="#contact" aria-label="Ask about development">↗</a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="card-icon">✧</div>
+                        <span class="card-number">03</span>
+                        <h3>Brand Identity</h3>
+                        <p>
+                            Unique visual identities that communicate
+                            your brand's personality.
+                        </p>
+                        <a href="#contact" aria-label="Ask about brand identity">↗</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- WORK SECTION -->
+        <section class="work section-padding" id="work">
+            <div class="container">
+                <span class="eyebrow">03 / OUR APPROACH</span>
+                <h2>Good ideas deserve<br><span>great execution.</span></h2>
+
+                <div class="work-grid">
+                    <div class="work-card work-one">
+                        <span>01 — DISCOVER</span>
+                        <h3>Understand the vision.</h3>
+                        <p>We begin with your goals and ideas.</p>
+                    </div>
+
+                    <div class="work-card work-two">
+                        <span>02 — CREATE</span>
+                        <h3>Design the experience.</h3>
+                        <p>We transform concepts into creative solutions.</p>
+                    </div>
+
+                    <div class="work-card work-three">
+                        <span>03 — LAUNCH</span>
+                        <h3>Bring it to life.</h3>
+                        <p>We build and refine the final experience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact section-padding" id="contact">
+            <div class="container contact-box">
+                <span class="eyebrow">04 / GET IN TOUCH</span>
+                <h2>Have an idea?<br><span>Let's make it happen.</span></h2>
+                <p>Every great project starts with a conversation.</p>
+                <a href="mailto:hello@example.com" class="primary-button">
+                    Start a Conversation ↗
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">NOVA<span>.</span></a>
+            <p>Designed with creativity. Built with purpose.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
         </div>
-    </section>
 
-    <section class="about" id="about">
-        <h2>About Us</h2>
-        <p>
-            Creative Studio is a place where creativity meets technology.
-            We focus on building attractive, simple and user-friendly digital
-            experiences for everyone.
-        </p>
-    </section>
-
-    <section class="services" id="services">
-        <h2>Our Services</h2>
-        <div class="service-container">
-            <div class="service-card">
-                <h3>Web Design</h3>
-                <p>Beautiful and modern website designs for your business.</p>
-            </div>
-            <div class="service-card">
-                <h3>Development</h3>
-                <p>Responsive websites built with modern web technologies.</p>
-            </div>
-            <div class="service-card">
-                <h3>Creative Ideas</h3>
-                <p>Fresh ideas to make your digital presence stand out.</p>
-            </div>
+        <div class="container copyright">
+            <p>© 2026 NOVA Studio. All rights reserved.</p>
+            <a href="#home">Back to top ↑</a>
         </div>
-    </section>
-
-    <section class="contact" id="contact">
-        <h2>Let's Connect</h2>
-        <p>Have a project idea? We'd love to hear from you.</p>
-        <a href="mailto:hello@example.com" class="btn">Contact Us</a>
-    </section>
-
-    <footer>
-        <p>© 2026 Creative Studio. All rights reserved.</p>
-        <p><a href="#home">Back to top</a></p>
     </footer>
 
 </body>
 </html>
+
